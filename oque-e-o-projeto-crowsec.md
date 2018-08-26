@@ -1,0 +1,1 @@
+o projeto crowsec , vem com o intuido de ajudar varios programadores e pentest , no seu dia a dia , tendo varias vertentes para cada tipo de situacao 
